@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Off Hours</title>
+  <meta name="description" content="A blog about what I make and learn after work.">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Gabarito:wght@600;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#posts">Skip to posts</a>
+
+  <!-- HEADER: this block is repeated on every page. Change one, change all three. -->
+  <header class="site-header">
+    <nav class="wrap" aria-label="Main">
+      <a class="logo" href="index.html">Off Hours</a>
+      <a href="index.html" aria-current="page">Posts</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO: the big opening area. The picture is an SVG, which is a drawing written as code. -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <h1>What I make when the workday ends</h1>
+          <p>Notes on a hobby: the projects, the mistakes, and what I would do differently.</p>
+        </div>
+
+        <svg viewBox="0 0 640 460" role="img" aria-label="A hanging lamp lighting a table with a camera, books, a jar of brushes and a mug">
+          <!-- light and lamp -->
+          <path d="M270 120H370L600 424H40Z" fill="#ffd84d"/>
+          <path d="M320 0V64" stroke="#fff" stroke-width="5"/>
+          <path d="M292 62H348L388 124H252Z" fill="#ff8fa3"/>
+          <ellipse cx="320" cy="124" rx="68" ry="9" fill="#fff"/>
+          <!-- books -->
+          <rect x="112" y="396" width="150" height="28" rx="3" fill="#2340c7"/>
+          <rect x="126" y="370" width="128" height="26" rx="3" fill="#fff"/>
+          <rect x="118" y="346" width="118" height="24" rx="3" fill="#ff8fa3"/>
+          <path d="M140 410H190M150 383H186" stroke="#ffd84d" stroke-width="5"/>
+          <!-- camera -->
+          <path d="M306 330L316 312H358L368 330Z" fill="#14226e"/>
+          <rect x="274" y="328" width="132" height="96" rx="10" fill="#14226e"/>
+          <rect x="274" y="348" width="132" height="14" fill="#ff8fa3"/>
+          <circle cx="338" cy="380" r="35" fill="#fff"/>
+          <circle cx="338" cy="380" r="25" fill="#2340c7"/>
+          <circle cx="329" cy="371" r="7" fill="#fff"/>
+          <!-- jar of brushes -->
+          <path d="M448 360L436 268M462 360V246M474 360L490 276" stroke="#14226e" stroke-width="6"/>
+          <path d="M429 270L432 242L444 266ZM455 248L462 214L469 248ZM484 278L498 250L498 282Z" fill="#ff8fa3"/>
+          <path d="M432 350H492V424H432Z" fill="#fff"/>
+          <path d="M432 384H492V424H432Z" fill="#2340c7"/>
+          <!-- mug -->
+          <circle cx="558" cy="398" r="15" fill="none" stroke="#fff" stroke-width="7"/>
+          <path d="M508 374H556V424H508Z" fill="#fff"/>
+        </svg>
+      </div>
+      <div class="table-edge"></div>
+    </section>
+
+    <section class="wrap" id="posts">
+      <div class="posts-head">
+        <h2>All posts</h2>
+        <div>
+          <label for="search">Search posts</label>
+          <input id="search" type="search" autocomplete="off">
+        </div>
+      </div>
+      <!-- main.js fills these two in from the list in posts.js -->
+      <div id="tags" class="tags" role="group" aria-label="Filter by topic"></div>
+      <div id="post-list"></div>
+      <p id="empty" role="status"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap"><p>Off Hours. Sample posts, ready to be replaced.</p></div>
+  </footer>
+
+  <!-- Order matters: posts.js holds the data that main.js uses. -->
+  <script src="posts.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
