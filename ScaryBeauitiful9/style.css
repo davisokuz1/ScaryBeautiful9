@@ -3,12 +3,12 @@
    light-dark(a, b) uses a in light mode and b in dark mode. */
 :root {
   color-scheme: light dark;
-  --blue: #2340c7;
+  --main: #c72823;
   --yellow: #ffd84d;
   --pink: #ff8fa3;
   --navy: #14226e;
   --page: light-dark(#ffffff, #0f1740);
-  --text: light-dark(#14183a, #eef0ff);
+  --text: light-dark(#14183a, #f7ffee);
   --muted: light-dark(#555b7d, #b3badf);
   --line: light-dark(#d5d9ee, #35407f);
   --link: light-dark(#2340c7, #ffd84d);
@@ -42,16 +42,17 @@ a { color: var(--link); }
 .skip:focus { left: 12px; top: 12px; z-index: 1; padding: 8px 14px; background: var(--yellow); color: var(--navy); }
 
 /* 3. HEADER AND FOOTER */
-.site-header { background: var(--blue); }
+.site-header { background: var(--main); }
 .site-header nav { display: flex; align-items: center; gap: 24px; min-height: 68px; }
 .site-header a { color: #fff; text-decoration: none; padding-block: 10px; }
 .site-header a:hover { text-decoration: underline; text-underline-offset: 6px; }
 .site-header a[aria-current] { color: var(--yellow); }
-.site-header .logo { margin-right: auto; font-size: 1.4rem; font-weight: 800; }
+.tagline { display: block; margin-top: 4px; font-size: 1.1rem; font-weight: 400; font-family: Creepster, cursive; }
+.site-header .logo { margin-right: auto; font-size: 2.4rem; font-weight: 800; }
 .site-footer { margin-top: 72px; padding-block: 22px; background: var(--navy); color: #fff; }
 
 /* 4. HERO */
-.hero { background: var(--blue); color: #fff; overflow: hidden; }
+.hero { background: var(--main); color: #fff; overflow: hidden; }
 .hero-grid { display: grid; grid-template-columns: 5fr 6fr; gap: 24px; align-items: center; }
 .hero-text p { max-width: 34ch; font-size: 1.15rem; }
 .hero svg { display: block; width: 100%; margin-bottom: -5.7%; margin-top: -68px; }
@@ -88,7 +89,7 @@ input {
 .prose { padding-top: 24px; }
 .prose > * { max-width: 66ch; }
 .prose h2 { margin: 2em 0 0.4em; }
-.prose blockquote { margin: 1.6em 0; padding: 18px 24px; background: var(--blue); color: #fff; font-size: 1.15rem; }
+.prose blockquote { margin: 1.6em 0; padding: 18px 24px; background: var(--main); color: #fff; font-size: 1.15rem; }
 .prose pre { overflow-x: auto; padding: 18px; background: var(--navy); color: #fff; font-size: 0.9rem; }
 .prose img { max-width: 100%; height: auto; }
 .more { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; margin-top: 48px; padding-top: 22px; border-top: 2px solid var(--line); }

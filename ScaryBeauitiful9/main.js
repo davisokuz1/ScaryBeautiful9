@@ -98,7 +98,7 @@ if (page) {
     const post = sorted[index];
     const newer = sorted[index - 1];
     const older = sorted[index + 1];
-    document.title = `${post.title} | Off Hours`;
+    document.title = `${post.title} | ScaryBeauitful9`;
 
     page.innerHTML = `
       <article>
